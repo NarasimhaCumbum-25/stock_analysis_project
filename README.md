@@ -1,0 +1,2 @@
+Intelligent Stock Market Analysis & Risk Forecasting System
+Developed a Python-based financial analytics system using NumPy, Pandas, Matplotlib, and SciPy to analyze stock performance, compute volatility and risk metrics, and forecast future price trends using statistical regression models. Implemented data cleaning, return analysis, risk evaluation, and visualization modules to deliver actionable financial insights.
